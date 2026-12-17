@@ -57,6 +57,27 @@ One question connects these interests: **how can I verify that a system produced
 
 I build tools that let agents construct, inspect, and revise actual artifacts — whether that's a line drawing, a 3D asset, or an interactive environment.
 
+### img2drawing-live2d · Editable 2.5D character performance
+
+<table>
+  <tr>
+    <td width="118" align="center" valign="middle"><a href="https://github.com/ictseoyoungmin/img2drawing-live2d"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing-live2d/main/assets/icon.svg" width="90" alt="img2drawing-live2d icon" /></a></td>
+    <td valign="middle">
+      <strong><a href="https://github.com/ictseoyoungmin/img2drawing-live2d">img2drawing-live2d ↗</a></strong><br/>
+      Turn authored vector drawings into editable 2.5D characters. Inspect individual parts, adjust expression and motion guides, and play the result in an offline browser studio or embed it with the animation SDK.<br/>
+      <sub><a href="https://ictseoyoungmin.github.io/img2drawing-live2d/?lang=en">Live gallery</a> · <a href="https://ictseoyoungmin.github.io/img2drawing-live2d/downloads/img2drawing-live2d.zip">Get the skill</a> · <a href="https://github.com/ictseoyoungmin/img2drawing-live2d/blob/main/ASSET-LICENSE.md">Example character license</a></sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://ictseoyoungmin.github.io/img2drawing-live2d/?portrait=Solene&amp;lang=en"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing-live2d/main/docs/media/Solene-acting.gif" width="170" alt="Solene expression and movement preview" /></a><br/><sub><strong>Solene</strong> · <a href="https://ictseoyoungmin.github.io/img2drawing-live2d/media/Solene-replay.mp4">Drawing replay</a></sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://ictseoyoungmin.github.io/img2drawing-live2d/?portrait=Yura&amp;lang=en"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing-live2d/main/docs/media/Yura-acting.gif" width="170" alt="Yura expression and movement preview" /></a><br/><sub><strong>Yura</strong> · <a href="https://ictseoyoungmin.github.io/img2drawing-live2d/media/Yura-replay.mp4">Drawing replay</a></sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://ictseoyoungmin.github.io/img2drawing-live2d/?portrait=Rin&amp;lang=en"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing-live2d/main/docs/media/Rin-acting.gif" width="170" alt="Rin expression and movement preview" /></a><br/><sub><strong>Rin</strong> · <a href="https://ictseoyoungmin.github.io/img2drawing-live2d/media/Rin-replay.mp4">Drawing replay</a></sub></td>
+  </tr>
+</table>
+
 ### img2drawing · Explicit stroke authoring
 
 <table>
@@ -75,29 +96,18 @@ I build tools that let agents construct, inspect, and revise actual artifacts �
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/ictseoyoungmin/img2drawing/tree/main/showcase/entries/croquis-sniper-girl-astra-v1">
-    <img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/showcase/entries/croquis-sniper-girl-astra-v1/timelapse.gif" width="300" alt="Character pencil-stroke drawing timelapse" />
-  </a><br/>
-  <sub><strong>Character drawing process</strong> · Pencil-stroke timelapse</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/ictseoyoungmin/img2drawing/tree/main/showcase/entries/croquis-sniper-girl-astra-v1"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/showcase/entries/croquis-sniper-girl-astra-v1/timelapse.gif" width="210" alt="Character croquis pencil-stroke replay" /></a><br/><sub><strong>Character croquis</strong> · <a href="assets/drawing/featured-lineart.png">Finished line art</a></sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/portrait.gif"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/docs/media/portrait.gif" width="210" alt="Graphite drawing replay of a woman with a blonde braid" /></a><br/><sub><strong>Graphite portrait</strong> · <a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/portrait.jpg">Reference</a></sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/steel.gif"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/docs/media/steel.gif" width="210" alt="Drawing replay of cloth draped over a steel bowl" /></a><br/><sub><strong>Cloth and steel</strong> · <a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/steel.jpg">Reference</a></sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/gallery.gif"><img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/docs/media/gallery.gif" width="210" alt="Ink drawing replay of a sunlit gallery interior" /></a><br/><sub><strong>Sunlit gallery</strong> · <a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/gallery.jpg">Reference</a></sub></td>
+  </tr>
+</table>
 
-<details>
-  <summary><strong>Finished character drawing</strong></summary>
-  <p align="center">
-    <a href="assets/drawing/featured-lineart.png">
-      <img src="assets/drawing/featured-lineart.png" width="455" alt="Character line art with a long rifle" />
-    </a><br/>
-    <sub>Finished line drawing</sub>
-  </p>
-</details>
-
-<p align="center">
-  <a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/media/hand-line-studies.gif">
-    <img src="https://raw.githubusercontent.com/ictseoyoungmin/img2drawing/main/docs/media/hand-line-studies.gif" width="360" alt="Animated pencil drawing line studies" />
-  </a><br/>
-  <sub>Additional pencil line studies</sub>
-</p>
+<sub>Portrait, cloth and steel, and gallery are from the <a href="https://github.com/ictseoyoungmin/img2drawing/blob/main/docs/releases/v1.7.0.md">v1.7.0 drawing studies</a>.</sub>
 
 ### RefAs · Reference Asset Foundry
 
