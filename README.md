@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Youngmin Seo — Machine learning research and engineering systems" />
+  <img src="assets/profile-banner-ridge.gif" width="100%" alt="Youngmin Seo — Machine learning research and engineering systems" />
   <p><strong>Machine Learning Research &nbsp;·&nbsp; Agent Systems &nbsp;·&nbsp; Computer Graphics</strong></p>
   <p>
     <a href="#research--publications">Research</a> &nbsp;·&nbsp;
