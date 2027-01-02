@@ -191,30 +191,57 @@ Additional experiments in procedural 3D authoring and spatial interfaces.
 
 Strand-based hair geometry, layered guides, and interactive side-by-side comparisons for developing and inspecting character appearance.
 
-<p align="center">
-  <a href="assets/experiments/hair-side-by-side-full.png">
-    <img src="assets/experiments/hair-side-by-side-full.png" width="820" alt="Side-by-side character hair comparison and controls" />
-  </a><br/>
-  <sub><strong>Hair appearance comparison</strong></sub>
-</p>
-
-<p align="center">
-  <a href="assets/experiments/hair-layer-guides-full.png">
-    <img src="assets/experiments/hair-layer-guides-full.png" width="820" alt="Character hair guide layers, inspector and scene tree" />
-  </a><br/>
-  <sub><strong>Hair guide-layer inspection</strong></sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/hair-side-by-side-full.png">
+        <img src="assets/experiments/hair-side-by-side-full.png" width="400" alt="Side-by-side character hair comparison and controls" />
+      </a><br/>
+      <sub><strong>Hair appearance comparison</strong></sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/hair-layer-guides-full.png">
+        <img src="assets/experiments/hair-layer-guides-full.png" width="400" alt="Character hair guide layers, inspector and scene tree" />
+      </a><br/>
+      <sub><strong>Hair guide-layer inspection</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/refas-final-form.gif">
+        <img src="assets/experiments/refas-final-form.gif" width="400" alt="RefAs-Character head and face viewed from different angles" />
+      </a><br/>
+      <sub><strong>07 · Final head and face review</strong></sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/refas-pose-transitions.gif">
+        <img src="assets/experiments/refas-pose-transitions.gif" width="400" alt="RefAs-Character moving between poses in the Korean national exercise routine" />
+      </a><br/>
+      <sub><strong>09 · National gymnastics pose transitions</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ### Interactive 3D creative environments
 
 Exploring spatial interaction, multi-view inspection, and iterative review workflows for 3D work.
 
-<p align="center">
-  <a href="assets/experiments/spatial-3d-workspace.webp">
-    <img src="assets/experiments/spatial-3d-workspace.webp" width="790" alt="Full view of a spatial 3D studio with a mechanical bird, multi-view panels and surrounding workspace" />
-  </a><br/>
-  <sub>Spatial 3D workspace</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/spatial-3d-workspace.webp">
+        <img src="assets/experiments/spatial-3d-workspace.webp" width="400" alt="Full view of a spatial 3D studio with a mechanical bird, multi-view panels and surrounding workspace" />
+      </a><br/>
+      <sub><strong>Spatial 3D workspace</strong></sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="assets/experiments/ym3d-dev-ing.png">
+        <img src="assets/experiments/ym3d-dev-ing.png" width="400" alt="YM3D Studio showing a character portrait and hair editing controls" />
+      </a><br/>
+      <sub><strong>YM3D Studio · Work in progress</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ## Technology
 
